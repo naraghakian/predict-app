@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090206920932",
+    "project_id": "predict-app-nareh",
+    "storage_bucket": "predict-app-nareh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090206920932:android:e5a740c56393e567eafcf1",
+        "android_client_info": {
+          "package_name": "com.example.my_first_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0Mjz7SndU7Y-DNYTyK42r_dKcVk4RTHQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
